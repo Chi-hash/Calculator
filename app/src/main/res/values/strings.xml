@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">FirstKotlin fr</string>
+    <string name="chibabay_text">Chibabay text</string>
+    <string name="button_bottom">button bottom</string>
+    <string name="click_to_see_what_s_up">Click to see what\'s up</string>
+    <string name="just_testing_positioning">Just testing positioning</string>
+    <string name="click_button">Click Button</string>
+    <string name="c">C</string>
+    <string name="division">/</string>
+    <string name="close_bracket">)</string>
+    <string name="open_bracket">(</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="multiply">*</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="minus">-</string>
+    <string name="_3">3</string>
+    <string name="_2">2</string>
+    <string name="add">+</string>
+    <string name="dot">.</string>
+    <string name="_0">0</string>
+    <string name="equals">=</string>
+</resources>
