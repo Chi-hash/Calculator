@@ -2,6 +2,27 @@
     <!-- Base application theme. -->
     <style name="Base.Theme.FirstKotlinFr" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your dark theme here. -->
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#ff9800</item>
+        <item name="colorPrimaryVariant">#9C27B0</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!--        secondary color-->
+        <item name="colorSecondary">#80CBC4</item>
+        <item name="colorSecondaryVariant">#0F766E</item>
+        <item name="colorOnSecondary">@color/black</item>
         <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+        <!-- Custom attributes for menu button and history - dark mode -->
+        <item name="colorMenuButton">@android:color/transparent</item>
+        <item name="colorOnMenuButton">@color/white</item>
+        <item name="colorHistoryBackground">@color/black</item>
+        <item name="colorOnHistoryBackground">@color/white</item>
+        <item name="colorHistoryDivider">#424242</item>
+        
+        <!-- Custom attributes for calculator interface - dark mode -->
+        <item name="colorCalculatorBackground">@color/black</item>
+        <item name="colorSolutionText">@color/white</item>
+        <item name="colorResultText">#039BE5</item>
+
     </style>
 </resources>
