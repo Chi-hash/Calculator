@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom attributes for menu button and history panel -->
+    <attr name="colorMenuButton" format="color" />
+    <attr name="colorOnMenuButton" format="color" />
+    <attr name="colorHistoryBackground" format="color" />
+    <attr name="colorOnHistoryBackground" format="color" />
+    <attr name="colorHistoryDivider" format="color" />
+    
+    <!-- Custom attributes for calculator interface -->
+    <attr name="colorCalculatorBackground" format="color" />
+    <attr name="colorSolutionText" format="color" />
+    <attr name="colorResultText" format="color" />
+</resources> 
+ 
